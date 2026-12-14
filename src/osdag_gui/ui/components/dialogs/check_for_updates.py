@@ -412,7 +412,7 @@ class UpdateDialog(QDialog):
         self.update_log = ""
         self.latest_version = None  # newest version found by the last check
         self.updating = False  # True while `conda update` runs: closing is blocked
-        self.conda_channels = ["osdag", "conda-forge", "geompy"]
+        self.conda_channels = ["test-osdag","osdag", "conda-forge", "geompy"]
         self.setWindowFlags(Qt.Dialog | Qt.FramelessWindowHint)
         self.setModal(True)
         self.setAttribute(Qt.WA_StyledBackground, True)
@@ -653,7 +653,7 @@ class UpdateDialog(QDialog):
                 # download the large conda-forge index just to look up one package.
                 # The full channel list is still used for the update itself.
                 cmd = [self.conda_path, "search", "--info", "--json",
-                       "--override-channels", "-c", "osdag", "osdag"]
+                       "--override-channels", "-c", "test-osdag", "osdag"]
             else:
                 self.update_text("<p style='color:red;'>Unknown installation type.</p>")
                 return
