@@ -60,7 +60,7 @@ requirements:
     # macOS/Windows get these from the OS
     - libgl                  # [linux]
     - libglu                 # [linux]
-    - xorg-libxcb            # [linux]
+    - libxcb                 # [linux]
     - xcb-util-cursor        # [linux]
     - fontconfig             # [linux]
 
